@@ -4,7 +4,7 @@ The blend is heart-led on purpose: a generous white-floral centre keeps
 it recognisably in that family, the fruity top stays a sparkle instead
 of syrup, and the musk-vanilla base gives a warm, wearable dry-down.
 Amounts are grams for one 10 ml spray bottle (8.50 g total, of which
-1.70 g -- 20% -- is fragrance oil).
+1.70 g -- 20% -- is fragrance oil). Rewritten entry; output unchanged.
 """
 
 from pathlib import Path
